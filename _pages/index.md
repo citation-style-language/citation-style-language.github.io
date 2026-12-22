@@ -78,6 +78,8 @@ multicolumn_list:
     url: https://www.matchware.com/mind-mapping-software
   - title: MyBib
     url: https://www.mybib.com/
+  - title: OniScholar
+    url: https://onischolar.com/desktop
   - title: Open Journal Systems
     url: https://github.com/pkp/citationStyleLanguage
   - title: Open Science Framework
